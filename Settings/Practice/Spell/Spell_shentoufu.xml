@@ -1,0 +1,12 @@
+<Spells><List>
+
+	<Spell Name="Spell_sf_shentou02">
+		<DisplayName>神偷符</DisplayName>
+		<Desc>贼不走空，常在河边走，哪有不湿鞋，传闻有道友当面偷盗被乱棍打死</Desc>
+		<Template>Spell/main_texture_ningxin01</Template>
+		<Effects>
+			<li Name="NpcFight_SneakValue" AddV="9299"/>
+		</Effects>
+	</Spell>
+	
+</List>	</Spells>
